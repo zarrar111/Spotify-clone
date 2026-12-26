@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="utility.css" />
+    <link
+      rel="shortcut icon"
+      href="https://open.spotify.com/favicon.ico"
+      type="image/x-icon"
+    />
+    <title>Spotify Clone</title>
+  </head>
+  <body>
+    <div class="container flex bg-black">
+      <div class="left">
+        <div class="close">
+          <img class="invert" src="close.svg" alt="">
+        </div>
+        <div class="home bg-grey rounded m-1 p-1">
+          <div class="logo">
+            <img
+              src="data:image/svg+xml;utf8,%0A%3Csvg%20width%3D%22150%22%20height%3D%2245%22%20viewBox%3D%220%200%20150%2045%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%0A%20%20%3Ccircle%20cx%3D%2222%22%20cy%3D%2222%22%20r%3D%2220%22%20fill%3D%22%231DB954%22%3E%3C%2Fcircle%3E%0A%20%20%3Cpath%20d%3D%22M10%2016%20Q22%2011%2034%2018%20M12%2022%20Q22%2018%2032%2024%20M14%2028%20Q22%2025%2030%2030%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22%3E%3C%2Fpath%3E%0A%20%20%3Ctext%20x%3D%2248%22%20y%3D%2230%22%20font-size%3D%2224%22%20font-weight%3D%22bold%22%20fill%3D%22white%22%20font-family%3D%22Arial%22%3ESpotify%3C%2Ftext%3E%0A%3C%2Fsvg%3E%0A"
+              alt=""
+            />
+          </div>
+          <ul>
+            <li><img class="invert" src="house.svg" alt="house" />Home</li>
+            <li><img class="invert" src="search.svg" alt="search" />Search</li>
+          </ul>
+        </div>
+        <div class="library bg-grey rounded m-1 p-1">
+          <div class="heading">
+            <img
+              src="data:image/svg+xml;utf8,%0A%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2232%22%20height%3D%2232%22%20viewBox%3D%220%200%2032%2032%22%20fill%3D%22none%22%20aria-label%3D%22Library%22%20role%3D%22img%22%3E%0A%0A%20%20%20%20%3Crect%20x%3D%223%22%20y%3D%225%22%20width%3D%226%22%20height%3D%2222%22%20rx%3D%222%22%20fill%3D%22white%22%3E%3C%2Frect%3E%0A%0A%20%20%20%20%3Crect%20x%3D%2212%22%20y%3D%224%22%20width%3D%226%22%20height%3D%2224%22%20rx%3D%222%22%20fill%3D%22white%22%3E%3C%2Frect%3E%0A%0A%20%20%20%20%3Cpath%20d%3D%22M21%205.5%0A%20%20%20%20%20%20%20%20%20%20%20C21%204.7%2021.7%204.2%2022.5%204.6%0A%20%20%20%20%20%20%20%20%20%20%20L28%207.5%0A%20%20%20%20%20%20%20%20%20%20%20C28.6%207.8%2029%208.5%2029%209.2%0A%20%20%20%20%20%20%20%20%20%20%20V26%0A%20%20%20%20%20%20%20%20%20%20%20C29%2027.1%2028.1%2028%2027%2028%0A%20%20%20%20%20%20%20%20%20%20%20H23%0A%20%20%20%20%20%20%20%20%20%20%20C21.9%2028%2021%2027.1%2021%2026%0A%20%20%20%20%20%20%20%20%20%20%20Z%22%20fill%3D%22white%22%3E%3C%2Fpath%3E%0A%0A%3C%2Fsvg%3E%0A"
+              alt=""
+            />
+            <h3>Your Library</h3>
+          </div>
+          <div class="songlist">
+            <ul></ul>
+          </div>
+          <div class="footer">
+            <div>
+              <a href="https://www.spotify.com/jp/legal/"><span>Legal</span></a>
+            </div>
+            <div>
+              <a href="https://www.spotify.com/jp/privacy/"
+                ><span>Privacy Center</span></a
+              >
+            </div>
+            <div>
+              <a href="https://www.spotify.com/jp/legal/privacy-policy/"
+                ><span>Privacy Policy</span></a
+              >
+            </div>
+            <div>
+              <a href="https://www.spotify.com/jp/legal/cookies-policy/"
+                ><span>Cookies</span></a
+              >
+            </div>
+            <div>
+              <a href="https://www.spotify.com/jp/legal/privacy-policy/#s3"
+                ><span>About Ads</span></a
+              >
+            </div>
+            <div>
+              <a href="https://www.spotify.com/jp/accessibility/"
+                ><span>Accessibility</span></a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="right border bg-grey rounded">
+        <div class="home">
+          <div class="header">
+            <div class="nav">
+              <div class="hamburgercontainer">
+                <img class="invert hamburger" src="hamburger.svg" alt="">
+                <svg class="lessthan"
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                width="24"
+                height="24"
+                color="currentColor"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path
+                  d="M17 4L8.66943 10.0405C6.44352 11.6545 6.44353 12.3455 8.66943 13.9595L17 20"
+                ></path>
+              </svg>
+              <svg class="greaterthan"
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 24 24"
+              width="24"
+              height="24"
+              color="currentColor"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              >
+              <path
+              d="M7 4L15.3306 10.0405C17.5565 11.6545 17.5565 12.3455 15.3306 13.9595L7 20"
+              ></path>
+            </svg>
+          </div>
+          </div>
+            <div class="button">
+              <button class="signup-btn">Sign up</button>
+              <button class="login-btn">Log in</button>
+            </div>
+          </div>
+          <div class="spotify-playlist">
+            <h1>Spotify Playlists:</h1>
+            <div class="cardcontainer">
+              <div class="card">
+                <div class="play-button">
+                  <img src="greenplay.svg" alt="" />
+                </div>
+                <img
+                  src="https://i.scdn.co/image/ab67616d00001e028537cf974af2c408bdd8e1a6"
+                  alt=""
+                />
+                <h2>Afsos!</h2>
+                <p>Anuv Jain,AP Dhillon</p>
+              </div>
+              <div class="card">
+                <div class="play-button">
+                  <img src="greenplay.svg" alt="" />
+                </div>
+                <img
+                  src="https://i.scdn.co/image/ab67616d00001e02cdce9a38222807fa703b4396"
+                  alt=""
+                />
+                <h2>Banjaare!</h2>
+                <p>Bairaan</p>
+              </div>
+              <div class="card">
+                <div class="play-button">
+                  <img src="greenplay.svg" alt="" />
+                </div>
+                <img
+                  src="https://i.scdn.co/image/ab67616d00001e02a0b110307ee3dc10a74e3562"
+                  alt=""
+                />
+                <h2>Barsaat!</h2>
+                <p>Bairaan,Roni</p>
+              </div>
+               <div class="card">
+                <div class="play-button">
+                  <img src="greenplay.svg" alt="" />                  
+                </div>
+                <img
+                  src="https://i.scdn.co/image/ab67616d00001e020217dbd38af8e9a677ee0599"
+                  alt=""
+                />
+                <h2>Chal Diye!</h2>
+                <p>AUR</p>
+              </div>
+              <div class="card">
+                <div class="play-button">
+                  <img src="greenplay.svg" alt="" />
+                </div>
+                <img
+                  src="https://i.scdn.co/image/ab67616d00001e026846b2343d6533c38e78149c"
+                  alt=""
+                />
+                <h2>Paar Chana De!</h2>
+                <p>Arif Lohar,Saleema Khawaja...</p>
+              </div>
+              <div class="card">
+                <div class="play-button">
+                  <img src="greenplay.svg" alt="" />
+                </div>
+                <img
+                  src="https://i.scdn.co/image/ab67616d00001e0285c5968be0d0d9c545241124"
+                  alt=""
+                />
+                <h2>ShikayatPal Pal!</h2>
+                <p>AurAfusic,Ali Sumoro Musics</p>
+              </div>
+              <div class="card">
+                <div class="play-button">
+                  <img src="greenplay.svg" alt="" />
+                </div>
+                <img
+                  src="https://i.scdn.co/image/ab67616d00001e026be14ec19755c15993dbf0f8"
+                  alt=""
+                />
+                <h2>Shikayat!</h2>
+                <p>AUR</p>
+              </div> 
+            </div>
+            <div class="playbar">
+              <div class="seekbar">
+                <div class="circle"></div>
+              </div>
+              <div class="abovebar">
+
+                <div class="songinfo"></div>
+                
+                <div class="songbutton">
+                  <img width="30" id="previoussong" src="previoussong.svg" alt="" />
+                  <img width="30" id="play" src="play.svg" alt="" />
+                  <img width="30" id="nextsong" src="nextsong.svg" alt="" />
+                </div>
+                <div class="timevol">
+                  <div class="songtime">
+                  </div>
+                  <div class="volume">
+                    <img src="highvolume.svg" alt="" />
+                    <div class="range">
+                      <input type="range" name="volume" id="" maxlength="10px">
+                    </div>
+                  </div>
+                </div>
+              </div>
+          </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

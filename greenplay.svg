@@ -1,0 +1,38 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="56"
+  height="56"
+  viewBox="0 0 56 56"
+>
+  <defs>
+    <radialGradient id="greenGradient" cx="50%" cy="45%" r="70%">
+      <stop offset="0%" stop-color="#00FF66" />
+      <stop offset="40%" stop-color="#1ED760" />
+      <stop offset="75%" stop-color="#078B3B" />
+      <stop offset="100%" stop-color="#001F0B" />
+    </radialGradient>
+
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="2" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <circle
+    cx="28"
+    cy="28"
+    r="24"
+    fill="url(#greenGradient)"
+    filter="url(#glow)"
+  />
+
+  <path
+    d="M23 17.5 C22.3 17.1 21.5 17.6 21.5 18.5
+       V37.5 C21.5 38.4 22.3 38.9 23 38.5
+       L39 29.5 C39.8 29 39.8 28 39 27.5 Z"
+    fill="#000000"
+  />
+</svg>
